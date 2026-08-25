@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <title>Survey Form</title>
+    <style>
+      body {
+        background-color: lightblue;
+      }
+      .fulfilled {
+        color: green;
+      }
+    </style>
   </head>
 
   <body>
     <h1 id="title">Games Preference Survey</h1>
-    <p id="description">A survey of what game's you like, thanks for participating!</p>
+    <p id="description">A survey of what games you like, thanks for participating!</p>
     
     <form id="survey-form">
 
@@ -15,21 +23,22 @@
         <legend>Personal Information</legend>
 
         <label id="name-label" for="name">First Name:</label>
-        <input type="text" id="name" name="name" placeholder="ex.: Mickel" required />
+        <input type="text" id="name" name="name" placeholder="ex.: Mickel" class="validate-input" data-target="name-label" required />
 
         <label id="surname-label" for="surname">Last Name:</label>
-        <input type="text" id="surname" name="surname" placeholder="ex.: Flagg"  />
+        <input type="text" id="surname" name="surname" placeholder="ex.: Flagg" class="validate-input" data-target="surname-label" />
 
         <label id="age-label" for="number">Age:</label>
-        <input type="number" name="age" id="number" min="18" max="99" placeholder="18+">
+        <input type="number" name="age" id="number" min="18" max="99" placeholder="18+" class="validate-input" data-target="age-label" required />
         
         <hr>
 
         <label id="gamertag-label" for="gamertag">Your Gamertag:</label>
-        <input type="text" id="gamertag" name="gamertag" placeholder="(optional) ex.: BowieKnife99" />
+        <input type="text" id="gamertag" name="gamertag" placeholder="(optional) ex.: BowieKnife99" class="validate-input" data-target="gamertag-label" />
 
         <label id="region-label" for="dropdown">Region:</label>
-        <select id="dropdown" name="region">
+        <select id="dropdown" name="region" class="validate-input" data-target="region-label">
+          <option value="">Select a region...</option>
           <option>North America (NA)</option>
           <option>South/Latin America (LATAM)</option>
           <option>Europe (EU)</option>
@@ -48,10 +57,9 @@
 
       <fieldset id="platform">
         <legend>Platform</legend>
-        
         <p>Which platform you mostly play your games on?</p>
 
-        <input type="radio" id="pc" name="platform" value="pc" checked />
+        <input type="radio" id="pc" name="platform" value="pc" />
         <label for="pc">PC</label>
 
         <input type="radio" id="console" name="platform" value="console" />
@@ -68,128 +76,112 @@
 
         <input type="radio" id="cloud" name="platform" value="cloud" />
         <label for="cloud">Cloud</label>
-
       </fieldset>
 
       <fieldset id="games">
-        <legend>Game's</legend>
+        <legend>Games</legend>
 
         <p>What's your top 3 games that you like the most?</p>
 
-        <label for="game1">1. </label>
-        <input type="text" id="game1" name="game" placeholder="ex.: Punishing: Gray Raven" required />
+        <label id="game1-label" for="game1">1. </label>
+        <input type="text" id="game1" name="game" placeholder="ex.: Punishing: Gray Raven" class="validate-input" data-target="game1-label" required />
         
-        <label id="number-label" for="time1">Hours Played: </label>
-        <input type="number" min="2" max="999999" id="time1" name="gametime" required />
+        <label id="time1-label" for="time1">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time1" name="gametime" class="validate-input" data-target="time1-label" required />
 
         <br>
-        <label for="game2">2. </label> 
-        <input type="text" id="game2" name="game" required />
+        <label id="game2-label" for="game2">2. </label> 
+        <input type="text" id="game2" name="game" class="validate-input" data-target="game2-label" required />
 
-        <label id="number-label" for="time2">Hours Played: </label>
-        <input type="number" min="2" max="999999" id="time2" name="gametime" required />
+        <label id="time2-label" for="time2">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time2" name="gametime" class="validate-input" data-target="time2-label" required />
 
         <br>
-        <label for="game3">3. </label> 
-        <input type="text" id="game3" name="game" required />
+        <label id="game3-label" for="game3">3. </label> 
+        <input type="text" id="game3" name="game" class="validate-input" data-target="game3-label" required />
 
-        <label id="number-label" for="time3">Hours Played: </label>
-        <input type="number" min="2" max="999999" id="time3" name="gametime" required />
+        <label id="time3-label" for="time3">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time3" name="gametime" class="validate-input" data-target="time3-label" required />
         
         <hr />
 
         <p>Which games are you planning to play soon?</p>
-        <label for="next-game">List them here: </label>
-        <textarea id="next-game" name="review" rows="5" 
-          cols="75" placeholder="e.g., Clair Obscur: Expedition 33, Astro Bot, Baldur's Gate 3"></textarea>
+        <label id="next-game-label" for="next-game">List them here: </label>
+        <textarea id="next-game" name="review" rows="5" cols="75" placeholder="e.g., Clair Obscur: Expedition 33, Astro Bot, Baldur's Gate 3" class="validate-input" data-target="next-game-label"></textarea>
 
         <hr />
 
-        <p>Game genre's you mostly like and play?</p>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="action">
-            Action
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="adventure">
-            Adventure
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="rpg">
-            Role Playing (RPG)
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="fps">
-            First-Person Shooter (FPS)
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="tps">
-            Third-Person Shooter
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="strategy">
-            Strategy
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="sports">
-            Sports
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="fighting">
-            Fighting
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="puzzle">
-            Puzzle
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="survivla">
-            Survival
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="horror">
-            Horror
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="mmorpg">
-            MMORPG
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="roguelike">
-            Roguelike
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="moba">
-            MOBA
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="card">
-            Card / Board Game
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="rhythm">
-            Rhythm / Music
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="sandbox">
-            Sandbox / Open World
-        </label>
-        <label class="genre">
-            <input type="checkbox" name="genres" value="casual">
-            Casual
-        </label>
-        <br>
-        <label class="genre"> Other:
-            <input type="text" name="genres">
-        </label>
-        
-
+        <p>Game genres you mostly like and play?</p>
+        <label class="genre-label"><input type="checkbox" name="genres" value="action"> Action</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="adventure"> Adventure</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="rpg"> Role Playing (RPG)</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="fps"> First-Person Shooter (FPS)</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="tps"> Third-Person Shooter</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="strategy"> Strategy</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="sports"> Sports</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="fighting"> Fighting</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="puzzle"> Puzzle</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="survival"> Survival</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="horror"> Horror</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="mmorpg"> MMORPG</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="roguelike"> Roguelike</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="moba"> MOBA</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="card"> Card / Board Game</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="rhythm"> Rhythm / Music</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="sandbox"> Sandbox / Open World</label>
+        <label class="genre-label"><input type="checkbox" name="genres" value="casual"> Casual</label>
       </fieldset>
 
+      <br>
       <label id="email-label" for="email">Email Address:</label>
-      <input required type="email" name="email" id="email" minlength="4" maxlength="64" placeholder="ex.: Player@email" />
+      <input required type="email" name="email" class="validate-input" id="email" minlength="4" maxlength="64" placeholder="ex.: Player@email.com" data-target="email-label" />
+      
+      <br><br>
       <button type="submit" id="submit">Submit Form</button>
 
     </form>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+    // 1. Handle regular inputs (text, number, email, select, textarea)
+            document.querySelectorAll('input:not([type="checkbox"]):not([type="radio"]), select, textarea').forEach(input => {
+                input.addEventListener('input', () => {
+        // Automatically finds the label linked via 'for="input_id"' or 'id="label_id"'
+                    const label = document.querySelector(`label[for="${input.id}"]`) || document.getElementById(`${input.id}-label`);
+                    if (!label) return;
+
+                    if (input.checkValidity() && input.value.trim() !== '') {
+                        label.classList.add('fulfilled');
+                    } else {
+                        label.classList.remove('fulfilled');
+                    }
+                });
+            });
+
+    // 2. Handle Checkboxes and Radio Buttons
+            document.querySelectorAll('input[type="checkbox"], input[type="radio"]').forEach(input => {
+                input.addEventListener('change', () => {
+                    const label = input.closest('label') || document.querySelector(`label[for="${input.id}"]`);
+                    if (!label) return;
+
+        // Clear green highlight for unselected radio buttons in the same group
+                    if (input.type === 'radio') {
+                        document.querySelectorAll(`input[name="${input.name}"]`).forEach(radio => {
+                            const radioLabel = radio.closest('label') || document.querySelector(`label[for="${radio.id}"]`);
+                            if (radioLabel) radioLabel.classList.remove('fulfilled');
+                        });
+                    }
+
+                    if (input.checked) {
+                        label.classList.add('fulfilled');
+                    } else {
+                        label.classList.remove('fulfilled');
+                    }
+                });
+            });
+
+        });
+    </script>
   </body>
 </html>
