@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Games Preference Survey</h1>
+    <p id="description">A survey of what game's you like, thanks for participating!</p>
+    
+    <form id="survey-form">
+
+      <fieldset id="person-info">
+        <legend>Personal Information</legend>
+
+        <label id="name-label" for="name">First Name:</label>
+        <input type="text" id="name" name="name" placeholder="ex.: Mickel" required />
+
+        <label id="surname-label" for="surname">Last Name:</label>
+        <input type="text" id="surname" name="surname" placeholder="ex.: Flagg"  />
+
+        <label id="age-label" for="number">Age:</label>
+        <input type="number" name="age" id="number" min="18" max="99" placeholder="18+">
+        
+        <hr>
+
+        <label id="gamertag-label" for="gamertag">Your Gamertag:</label>
+        <input type="text" id="gamertag" name="gamertag" placeholder="(optional) ex.: BowieKnife99" />
+
+        <label id="region-label" for="dropdown">Region:</label>
+        <select id="dropdown" name="region">
+          <option>North America (NA)</option>
+          <option>South/Latin America (LATAM)</option>
+          <option>Europe (EU)</option>
+          <option>Middle East & North Africa (MENA)</option>
+          <option>China (CN)</option>
+          <option>Japan (JP)</option>
+          <option>Korea (KR)</option>
+          <option>Southeast Asia (SEA)</option>
+          <option>South Asia</option>
+          <option>Oceania (OCE)</option>
+          <option>Africa</option>
+          <option>Antartica Super Server (ASS)</option>
+        </select>
+
+      </fieldset>
+
+      <fieldset id="platform">
+        <legend>Platform</legend>
+        
+        <p>Which platform you mostly play your games on?</p>
+
+        <input type="radio" id="pc" name="platform" value="pc" checked />
+        <label for="pc">PC</label>
+
+        <input type="radio" id="console" name="platform" value="console" />
+        <label for="console">Console</label>
+
+        <input type="radio" id="mobile" name="platform" value="mobile" />
+        <label for="mobile">Mobile</label>
+
+        <input type="radio" id="handheld" name="platform" value="handheld" />
+        <label for="handheld">Handheld</label>
+
+        <input type="radio" id="vr" name="platform" value="vr" />
+        <label for="vr">VR</label>
+
+        <input type="radio" id="cloud" name="platform" value="cloud" />
+        <label for="cloud">Cloud</label>
+
+      </fieldset>
+
+      <fieldset id="games">
+        <legend>Game's</legend>
+
+        <p>What's your top 3 games that you like the most?</p>
+
+        <label for="game1">1. </label>
+        <input type="text" id="game1" name="game" placeholder="ex.: Punishing: Gray Raven" required />
+        
+        <label id="number-label" for="time1">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time1" name="gametime" required />
+
+        <br>
+        <label for="game2">2. </label> 
+        <input type="text" id="game2" name="game" required />
+
+        <label id="number-label" for="time2">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time2" name="gametime" required />
+
+        <br>
+        <label for="game3">3. </label> 
+        <input type="text" id="game3" name="game" required />
+
+        <label id="number-label" for="time3">Hours Played: </label>
+        <input type="number" min="2" max="999999" id="time3" name="gametime" required />
+        
+        <hr />
+
+        <p>Which games are you planning to play soon?</p>
+        <label for="next-game">List them here: </label>
+        <textarea id="next-game" name="review" rows="5" 
+          cols="75" placeholder="e.g., Clair Obscur: Expedition 33, Astro Bot, Baldur's Gate 3"></textarea>
+
+        <hr />
+
+        <p>Game genre's you mostly like and play?</p>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="action">
+            Action
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="adventure">
+            Adventure
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="rpg">
+            Role Playing (RPG)
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="fps">
+            First-Person Shooter (FPS)
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="tps">
+            Third-Person Shooter
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="strategy">
+            Strategy
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="sports">
+            Sports
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="fighting">
+            Fighting
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="puzzle">
+            Puzzle
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="survivla">
+            Survival
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="horror">
+            Horror
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="mmorpg">
+            MMORPG
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="roguelike">
+            Roguelike
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="moba">
+            MOBA
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="card">
+            Card / Board Game
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="rhythm">
+            Rhythm / Music
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="sandbox">
+            Sandbox / Open World
+        </label>
+        <label class="genre">
+            <input type="checkbox" name="genres" value="casual">
+            Casual
+        </label>
+        <br>
+        <label class="genre"> Other:
+            <input type="text" name="genres">
+        </label>
+        
+
+      </fieldset>
+
+      <label id="email-label" for="email">Email Address:</label>
+      <input required type="email" name="email" id="email" minlength="4" maxlength="64" placeholder="ex.: Player@email" />
+      <button type="submit" id="submit">Submit Form</button>
+
+    </form>
+  </body>
+</html>
