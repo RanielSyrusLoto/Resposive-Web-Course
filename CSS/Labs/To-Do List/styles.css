@@ -1,23 +1,18 @@
-* {
+body {
     color: maroon;
     font-family: Arial, sans-serif; 
 }
 
 .container {
     background-color: rgb(255, 226, 164);
-    padding: 20px;
+    padding: 30px;
     margin-top: 100px;
     margin-left: auto;
     margin-right: auto;
-    max-width: 600px;
+    max-width: 500px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     border: 2px solid rgba(158, 16, 16, 0.404);
-}
-
-a {
-    text-decoration: none;
-    color: red;
 }
 
 h1 {
@@ -29,15 +24,51 @@ h1 {
     margin: 0;
 }
 
-li {
+.todo-list > li {
     list-style-type: none;
-    padding: 15px; 
-    display: flex;
-    justify-content: center; 
-    align-items: center;
-    gap: 10px;
+    padding: 20px;
+    background-color: rgb(255, 248, 235);    
+    margin-bottom: 20px;
+    border-radius: 10px; 
+    display: block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid rgba(158, 16, 16, 0.404);
 }
 
 label {
     cursor: pointer;
+}
+
+.sub-item {
+    margin-top: 15px;
+}
+
+.sub-item li {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: red;
+}
+
+a:hover {
+    color: rgb(243, 104, 104);
+}
+
+a:active {
+    color: rgb(253, 194, 194);
+}
+
+a:visited {
+    color: rgb(243, 104, 104);
+}
+
+a:focus {
+    outline: 3px solid maroon;
+    outline-offset: 2px;
 }
