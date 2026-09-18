@@ -1,22 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
-    <header>
 
-    </header>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Styled To-Do List</title>
+</head>
+
+<body>
+    <header></header>
     <div class="container">
         <h1>To-Do List</h1>
-        <ul>
-            <li>Task 1</li>
-            <li>Task 2</li>
-            <li>Task 3</li>
+        <ul class="todo-list">
+            
+            <li>
+                <input type="checkbox" id="task1">
+                <label for="task1">Task 1</label>
+                <ul class="sub-item">
+                    <li>
+                        <a class="sub-item-link" href="https://github.com/RanielSyrusLoto" target="_blank">here</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <input type="checkbox" id="task2">
+                <label for="task2">Task 2</label>
+                <ul class="sub-item">
+                    <li>
+                        <a class="sub-item-link" href="https://github.com/RanielSyrusLoto" target="_blank">here</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <input type="checkbox" id="task3">
+                <label for="task3">Task 3</label>
+                <ul class="sub-item">
+                    <li>
+                        <a class="sub-item-link" href="https://github.com/RanielSyrusLoto" target="_blank">here</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <input type="checkbox" id="task4">
+                <label for="task4">Task 4</label>
+                <ul class="sub-item">
+                    <li>
+                        <a class="sub-item-link" href="https://github.com/RanielSyrusLoto" target="_blank">here</a>
+                    </li>
+                </ul>
+            </li>
+
         </ul>
     </div>
 </body>
+
 </html>
