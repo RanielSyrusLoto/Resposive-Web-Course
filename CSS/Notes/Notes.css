@@ -7,3 +7,13 @@
   border-radius: 100px;
 }
 
+/* Gradients Example */
+.linear-gradient {
+  background: linear-gradient(to right, red, blue);
+  height: 10vh;
+}
+
+.radial-gradient {
+  background: radial-gradient(circle, red, blue);
+  height: 10vh;
+}
